@@ -34,6 +34,11 @@ variable "ingress_rules" {
   }))
   nullable = false
 }
+variable "instance_name" {
+  description = "Name tag for jenkins ec2 instance "
+  type        = string
+  default     = "workshop-jenkins"
+}
 # -------------------------Jenkins file variables-------------------
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
